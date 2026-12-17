@@ -1,6 +1,6 @@
 <div align="center">
 
-  <img src="assets/hero.png" width="100%" alt="Profile banner for Satria Bagus Nurhadianto">
+  <img src="assets/hero-cyan.svg" width="100%" alt="Profile banner for Satria Bagus Nurhadianto">
 
 </div>
 
@@ -14,7 +14,7 @@
 ### 01 / ABOUT
 
 <p align="center">
-  <img src="assets/about.png" width="92%" alt="About card: based in Lamongan, focus areas, and toolchain">
+  <img src="assets/about-cyan.svg" width="92%" alt="About card: based in Lamongan, focus areas, and toolchain">
 </p>
 
 - Computer Science student at Universitas Muhammadiyah Lamongan (2025–2029), based in Lamongan, Jawa Timur.
