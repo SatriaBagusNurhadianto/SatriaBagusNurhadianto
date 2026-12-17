@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="460" viewBox="0 0 1400 460" role="img" aria-labelledby="title desc">
+<title id="title">About Satria</title>
+<desc id="desc">Computer science student based in Lamongan, focusing on Go, security software, and developer tools.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#08151b"/><stop offset="1" stop-color="#0b2028"/></linearGradient><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#b8ecf4" stroke-opacity=".035"/></pattern></defs>
+<rect width="1400" height="460" rx="12" fill="url(#bg)"/><rect width="1400" height="460" rx="12" fill="url(#grid)"/>
+<text x="60" y="75" fill="#60d8e4" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" letter-spacing="3">A LITTLE ABOUT ME</text>
+<text x="60" y="120" fill="#b0c8cf" font-family="Segoe UI,Arial,sans-serif" font-size="20">Computer Science student at Universitas Muhammadiyah Lamongan.</text>
+<g font-family="Segoe UI,Arial,sans-serif">
+<rect x="60" y="160" width="400" height="220" rx="10" fill="#0b1c23" stroke="#176477"/>
+<text x="88" y="205" fill="#51d4e3" font-size="15" font-weight="700" letter-spacing="2">BASED IN</text>
+<text x="88" y="252" fill="#effbff" font-size="24">Lamongan, Indonesia</text>
+<text x="88" y="298" fill="#a8c2ca" font-size="18">East Java · Computer Science</text>
+<text x="88" y="340" fill="#a8c2ca" font-size="18">Universitas Muhammadiyah Lamongan</text>
+<rect x="500" y="160" width="400" height="220" rx="10" fill="#0b1c23" stroke="#176477"/>
+<text x="528" y="205" fill="#51d4e3" font-size="15" font-weight="700" letter-spacing="2">WHAT I BUILD</text>
+<text x="528" y="252" fill="#effbff" font-size="23">Go applications</text>
+<text x="528" y="294" fill="#a8c2ca" font-size="18">Security and backend tools</text>
+<text x="528" y="336" fill="#a8c2ca" font-size="18">Small projects, learned by building</text>
+<rect x="940" y="160" width="400" height="220" rx="10" fill="#0b1c23" stroke="#176477"/>
+<text x="968" y="205" fill="#51d4e3" font-size="15" font-weight="700" letter-spacing="2">CURRENT PROJECTS</text>
+<text x="968" y="252" fill="#effbff" font-size="23">7Guard · Raven · Orca</text>
+<text x="968" y="294" fill="#a8c2ca" font-size="18">Go · PostgreSQL · security</text>
+<text x="968" y="336" fill="#a8c2ca" font-size="18">Lamongan · Indonesia</text>
+</g>
+<path d="M60 414H1340" stroke="#167084" stroke-width="2"/>
+<text x="60" y="442" fill="#60d8e4" font-family="Consolas,monospace" font-size="15" letter-spacing="2">STUDENT   /   BUILDER   /   STILL LEARNING</text>
+</svg>
