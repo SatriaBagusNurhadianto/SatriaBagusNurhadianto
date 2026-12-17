@@ -34,20 +34,10 @@
   <img src="https://img.shields.io/badge/GIT-00ADD8?style=flat-square&logo=git&logoColor=07131A" alt="Git" height="22">
 </p>
 
-### 03 / BUILT BY ME
+### 03 / ORIGINAL PROJECTS
 
 <table>
 <tr>
-<td width="33%" valign="top">
-
-**<a href="https://github.com/SatriaBagusNurhadianto/Corvus">Corvus</a>**
-
-<img src="https://img.shields.io/badge/GO-00ADD8?style=flat-square&logo=go&logoColor=07131A" alt="Go" height="20">
-<img src="https://img.shields.io/badge/NEO4J-00ADD8?style=flat-square&logo=neo4j&logoColor=07131A" alt="Neo4j" height="20">
-
-OSINT and digital forensics toolkit for metadata extraction, entity correlation, and forensic reporting.
-
-</td>
 <td width="33%" valign="top">
 
 **<a href="https://github.com/SatriaBagusNurhadianto/raven">Raven</a>**
@@ -55,47 +45,26 @@ OSINT and digital forensics toolkit for metadata extraction, entity correlation,
 <img src="https://img.shields.io/badge/GO-00ADD8?style=flat-square&logo=go&logoColor=07131A" alt="Go" height="20">
 <img src="https://img.shields.io/badge/POSTGRESQL-00ADD8?style=flat-square&logo=postgresql&logoColor=07131A" alt="Postgres" height="20">
 
-Self-hosted game backend with auth, cloud saves, leaderboards, and APIs for game clients.
+Self-hosted game backend with authentication, cloud saves, leaderboards, and APIs for game clients.
 
 </td>
 <td width="33%" valign="top">
 
-**<a href="https://github.com/SatriaBagusNurhadianto/go-magnetar">go-magnetar</a>**
+**<a href="https://github.com/SatriaBagusNurhadianto/Corvus">Corvus</a>**
 
-<img src="https://img.shields.io/badge/GO-00ADD8?style=flat-square&logo=go&logoColor=07131A" alt="Go" height="20">
+<img src="https://img.shields.io/badge/TYPESCRIPT-00ADD8?style=flat-square&logo=typescript&logoColor=07131A" alt="TypeScript" height="20">
 
-Standalone AI chat agent with a local knowledge base, document indexing, and customizable skills.
+OSINT metadata and digital forensics toolkit for extraction, entity correlation, and reporting.
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 
 **<a href="https://github.com/SatriaBagusNurhadianto/TCA-Rex-Version">TCA-Rex</a>**
 
-<img src="https://img.shields.io/badge/NODEJS-00ADD8?style=flat-square&logo=nodedotjs&logoColor=07131A" alt="Node.js" height="20">
+<img src="https://img.shields.io/badge/JAVASCRIPT-00ADD8?style=flat-square&logo=javascript&logoColor=07131A" alt="JavaScript" height="20">
 <img src="https://img.shields.io/badge/GO-00ADD8?style=flat-square&logo=go&logoColor=07131A" alt="Go" height="20">
 
 Learning-focused recon and security testing toolkit built with Node.js and Go.
-
-</td>
-<td width="33%" valign="top">
-
-**EDAN**
-
-<img src="https://img.shields.io/badge/REACT-00ADD8?style=flat-square&logo=react&logoColor=07131A" alt="React" height="20">
-<img src="https://img.shields.io/badge/VITE-00ADD8?style=flat-square&logo=vite&logoColor=07131A" alt="Vite" height="20">
-
-Scholarship portal for Indonesia.
-
-</td>
-<td width="33%" valign="top">
-
-**<a href="https://github.com/SatriaBagusNurhadianto/SatriaBagusNurhadianto">This profile</a>**
-
-<img src="https://img.shields.io/badge/MARKDOWN-00ADD8?style=flat-square&logo=markdown&logoColor=07131A" alt="Markdown" height="20">
-
-A small window into what I build and what I’m learning.
 
 </td>
 </tr>
@@ -127,6 +96,6 @@ A small window into what I build and what I’m learning.
 
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:07131A,50:087E9B,100:00ADD8&height=100&section=footer&animation=fadeIn" alt="Cyan footer">
 
-  <sub>Satria Bagus Nurhadianto · built with Go, curiosity, and too many terminal tabs.</sub>
+  <sub>Satria Bagus Nurhadianto · Go, curiosity, and too many terminal tabs.</sub>
 
 </div>
