@@ -126,7 +126,7 @@ Fix RangeError in formDataToJSON when a field is named "length".
 
 <a href="https://github.com/Official-Space-AI/OpenPhysGraspGen/pull/68"><img src="https://img.shields.io/badge/PR-68-B01233?style=flat-square&logo=github&logoColor=E8EDF9" alt="PR 68" height="20"></a>
 
-Expose __version__ and a --version flag.
+Expose `__version__` and a `--version` flag.
 
 </td>
 <td width="33%" valign="top">
@@ -146,7 +146,7 @@ Exclude dot-directories by default.
 
 <a href="https://github.com/pydantic/pydantic/pull/14098"><img src="https://img.shields.io/badge/PR-14098-B01233?style=flat-square&logo=github&logoColor=E8EDF9" alt="PR 14098" height="20"></a>
 
-Robust BaseModel.__eq__.
+Robust `BaseModel.__eq__`.
 
 </td>
 <td width="33%" valign="top">
