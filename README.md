@@ -40,6 +40,15 @@
 <tr>
 <td width="33%" valign="top">
 
+**<a href="https://github.com/SatriaBagusNurhadianto/7guard">7Guard</a>**
+
+<img src="https://img.shields.io/badge/GO-00ADD8?style=flat-square&logo=go&logoColor=07131A" alt="Go" height="20">
+
+Self-hosted security gateway for backend applications, with WAF detection, API abuse controls, and rate limiting.
+
+</td>
+<td width="33%" valign="top">
+
 **<a href="https://github.com/SatriaBagusNurhadianto/raven">Raven</a>**
 
 <img src="https://img.shields.io/badge/GO-00ADD8?style=flat-square&logo=go&logoColor=07131A" alt="Go" height="20">
@@ -48,6 +57,17 @@
 Self-hosted game backend with authentication, cloud saves, leaderboards, and APIs for game clients.
 
 </td>
+<td width="33%" valign="top">
+
+**<a href="https://github.com/SatriaBagusNurhadianto/orca">Orca</a>**
+
+<img src="https://img.shields.io/badge/GO-00ADD8?style=flat-square&logo=go&logoColor=07131A" alt="Go" height="20">
+
+Personal password manager with a Go core, encrypted vault, and CLI.
+
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 
 **<a href="https://github.com/SatriaBagusNurhadianto/Corvus">Corvus</a>**
@@ -65,6 +85,15 @@ OSINT metadata and digital forensics toolkit for extraction, entity correlation,
 <img src="https://img.shields.io/badge/GO-00ADD8?style=flat-square&logo=go&logoColor=07131A" alt="Go" height="20">
 
 Learning-focused recon and security testing toolkit built with Node.js and Go.
+
+</td>
+<td width="33%" valign="top">
+
+**<a href="https://github.com/SatriaBagusNurhadianto/suspicious-file-scanner">Suspicious File Scanner</a>**
+
+<img src="https://img.shields.io/badge/PYTHON-00ADD8?style=flat-square&logo=python&logoColor=07131A" alt="Python" height="20">
+
+Local desktop app for static analysis of suspicious files. Files stay on the user's machine.
 
 </td>
 </tr>
